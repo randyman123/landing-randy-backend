@@ -1,0 +1,1317 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Randy Vilches — Desarrollador Backend. APIs, bases de datos, lógica de negocio e integraciones para proyectos digitales reales."
+    />
+    <title>Randy Vilches | Desarrollador Backend</title>
+    <link rel="stylesheet" href="styles.css?v=20260716-6" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- ══════════════════════ HEADER ══════════════════════ -->
+    <header class="header" id="header">
+      <div class="container header__inner">
+        <a href="#hero" class="logo">
+          <span class="logo__bracket">{</span>
+          <span class="logo__name"
+            >Randy<span class="logo__accent">.</span>dev</span
+          >
+          <span class="logo__bracket">}</span>
+        </a>
+        <nav class="nav" id="nav">
+          <a href="#about" class="nav__link">Sobre mí</a>
+          <a href="#build" class="nav__link">Qué construyo</a>
+          <a href="#projects" class="nav__link">Proyectos</a>
+          <a href="#stack" class="nav__link">Stack</a>
+          <a href="#services" class="nav__link">Servicios</a>
+          <a href="#contact" class="nav__link nav__link--cta">Contacto</a>
+        </nav>
+        <button class="hamburger" id="hamburger" aria-label="Abrir menú">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- ══════════════════════ WHATSAPP FLOTANTE ══════════════════════ -->
+    <a
+      href="https://wa.me/56987354067?text=Hola%20Randy%2C%20vi%20tu%20portafolio%20y%20me%20gustar%C3%ADa%20conversar%20sobre%20un%20proyecto%20digital."
+      class="whatsapp-fab"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Contactar por WhatsApp"
+    >
+      <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28">
+        <path
+          d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"
+        />
+      </svg>
+      <span class="whatsapp-fab__tooltip">Escribir por WhatsApp</span>
+    </a>
+
+    <main>
+      <!-- ══════════════════════ HERO ══════════════════════ -->
+      <section class="hero" id="hero">
+        <div class="hero__bg-grid"></div>
+        <div class="hero__terminal-lines" aria-hidden="true">
+          <div class="tl tl--1">GET /api/v1/projects → 200 OK</div>
+          <div class="tl tl--2">POST /auth/login → token_issued</div>
+          <div class="tl tl--3">
+            QUERY: SELECT * FROM services WHERE active = true
+          </div>
+          <div class="tl tl--4">WEBHOOK: payment.completed → processing</div>
+          <div class="tl tl--5">AI_AGENT: analyzing → inference_ready</div>
+        </div>
+        <div class="container hero__content">
+          <p class="hero__label">
+            <span class="dot"></span> Disponible para proyectos
+          </p>
+          <h1 class="hero__title">
+            Desarrollador<br />
+            <span class="hero__title--accent">Backend</span>
+          </h1>
+          <p class="hero__subtitle">
+            Construyo backend para proyectos reales: APIs, datos, lógica de
+            negocio e integraciones que hacen funcionar una idea digital.
+          </p>
+          <div class="hero__code-block">
+            <span class="cb__comment">// Contacto profesional</span><br />
+            <span class="cb__key">const</span>
+            <span class="cb__var">randy</span> = {<br />
+            &nbsp;&nbsp;<span class="cb__prop">correo</span>:
+            <span class="cb__str">"randy.vilches@outlook.es"</span>,<br />
+            &nbsp;&nbsp;<span class="cb__prop">contacto</span>:
+            <span class="cb__str">"+56987354067"</span>,<br />
+            &nbsp;&nbsp;<span class="cb__prop">linkedin</span>:
+            <span class="cb__str"
+              >"linkedin.com/in/randy-israel-vilches-mella-9a5986162"</span
+            >
+            <span class="cb__cursor">▋</span><br />
+            };
+          </div>
+          <div class="hero__actions">
+            <a
+              href="https://wa.me/56987354067?text=Hola%20Randy%2C%20vi%20tu%20portafolio%20y%20me%20gustar%C3%ADa%20conversar%20sobre%20un%20proyecto%20digital."
+              class="btn btn--whatsapp"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                width="18"
+                height="18"
+                fill="currentColor"
+              >
+                <path
+                  d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"
+                />
+              </svg>
+              Contactar por WhatsApp
+            </a>
+            <a href="#projects" class="btn btn--primary">Ver proyectos</a>
+            <a href="#contact" class="btn btn--outline">Hablemos</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════════════════ SOBRE MÍ ══════════════════════ -->
+      <section class="section about" id="about">
+        <div class="container">
+          <div class="section__label">01 — About</div>
+          <div class="about__grid">
+            <div class="about__text">
+              <h2 class="section__title">
+                Hola, soy <span class="accent">Randy Vilches</span>
+              </h2>
+              <p>
+                Soy desarrollador de software backend egresado
+                <strong
+                  >Técnico en Programación y Análisis de Sistemas del Instituto
+                  Profesional San Sebastián (2025)</strong
+                >
+                y del
+                <strong
+                  >Bootcamp Backend desarrollado junto a la Universidad de Chile
+                  (2025)</strong
+                >, donde construí proyectos reales con las tecnologías que usa
+                la industria hoy.
+              </p>
+              <p>
+                Durante mi formación desarrollé sistemas completos de
+                e-commerce, aplicaciones médicas, plataformas de análisis
+                deportivo con IA, y múltiples APIs especializadas con NestJS y
+                TypeScript. Cada proyecto fue diseñado desde cero: arquitectura,
+                base de datos, autenticación, integraciones y despliegue.
+              </p>
+              <p>
+                Me especializo en transformar ideas de emprendedores y negocios
+                en infraestructura digital sólida. No solo escribo código:
+                entiendo el problema, diseño la solución y la entrego
+                funcionando. Integro IA como herramienta real dentro de los
+                sistemas, no como moda.
+              </p>
+            </div>
+            <div class="about__visual">
+              <div class="about__stats">
+                <div class="stat-card">
+                  <span class="stat-card__num">3</span>
+                  <span class="stat-card__label">Proyectos destacados</span>
+                </div>
+                <div class="stat-card">
+                  <span class="stat-card__num">2</span>
+                  <span class="stat-card__label"
+                    >Formaciones especializadas</span
+                  >
+                </div>
+                <div class="stat-card">
+                  <span class="stat-card__num">19+</span>
+                  <span class="stat-card__label">Tecnologías dominadas</span>
+                </div>
+                <div class="stat-card">
+                  <span class="stat-card__num">Backend</span>
+                  <span class="stat-card__label"
+                    >Especialización principal</span
+                  >
+                </div>
+              </div>
+
+              <div
+                class="about-carousel reveal"
+                aria-label="Fotografías personales y académicas"
+              >
+                <div class="about-carousel__viewport">
+                  <div class="about-carousel__track">
+                    <figure class="about-carousel__slide is-active">
+                      <div class="about-carousel__placeholder">
+                        <span>Imagen próximamente</span>
+                      </div>
+                      <img
+                        src="assets/img/titulacion1.JPG"
+                        alt="Randy Vilches durante su ceremonia de titulación"
+                        loading="lazy"
+                        onerror="this.style.display = 'none'"
+                      />
+                    </figure>
+                    <figure class="about-carousel__slide">
+                      <div class="about-carousel__placeholder">
+                        <span>Imagen próximamente</span>
+                      </div>
+                      <img
+                        src="assets/img/titulacion2.JPG"
+                        alt="Randy Vilches celebrando la finalización de su formación académica"
+                        loading="lazy"
+                        onerror="this.style.display = 'none'"
+                      />
+                    </figure>
+                  </div>
+                </div>
+                <button
+                  class="about-carousel__control about-carousel__control--prev"
+                  type="button"
+                  aria-label="Ver fotografía anterior"
+                >
+                  &#8592;
+                </button>
+                <button
+                  class="about-carousel__control about-carousel__control--next"
+                  type="button"
+                  aria-label="Ver fotografía siguiente"
+                >
+                  &#8594;
+                </button>
+                <div
+                  class="about-carousel__indicators"
+                  aria-label="Seleccionar fotografía"
+                ></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tech Grid -->
+          <div class="tech-grid">
+            <div class="tech-group tech-group--blue">
+              <h4 class="tech-group__label">⚙️ Backend</h4>
+              <div class="tech-group__items">
+                <span>Node.js</span>
+                <span>NestJS</span>
+                <span>TypeScript</span>
+                <span>JavaScript</span>
+              </div>
+            </div>
+            <div class="tech-group tech-group--purple">
+              <h4 class="tech-group__label">🗄️ Bases de datos</h4>
+              <div class="tech-group__items">
+                <span>PostgreSQL</span>
+                <span>MySQL</span>
+                <span>MongoDB</span>
+                <span>SQL &amp; NoSQL</span>
+              </div>
+            </div>
+            <div class="tech-group tech-group--cyan">
+              <h4 class="tech-group__label">📱 Frontend / Mobile</h4>
+              <div class="tech-group__items">
+                <span>React</span>
+                <span>React Native</span>
+              </div>
+            </div>
+            <div class="tech-group tech-group--orange">
+              <h4 class="tech-group__label">🛠️ Herramientas</h4>
+              <div class="tech-group__items">
+                <span>Git &amp; GitHub</span>
+                <span>Postman</span>
+                <span>Swagger</span>
+                <span>Docker</span>
+              </div>
+            </div>
+            <div class="tech-group tech-group--green">
+              <h4 class="tech-group__label">☁️ DevOps &amp; Seguridad</h4>
+              <div class="tech-group__items">
+                <span>AWS</span>
+                <span>JWT / Auth</span>
+                <span>Testing</span>
+                <span>APIs REST</span>
+              </div>
+            </div>
+            <div class="tech-group tech-group--yellow">
+              <h4 class="tech-group__label">🤖 IA &amp; Arquitectura</h4>
+              <div class="tech-group__items">
+                <span>IA aplicada</span>
+                <span>Integraciones</span>
+                <span>Lógica de negocio</span>
+                <span>Arquitectura de sistemas</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════════════════ FORMACIÓN ══════════════════════ -->
+      <section class="section formation" id="formation">
+        <div class="container">
+          <div class="section__label">02 — Formación</div>
+          <h2 class="section__title">
+            Educación <span class="accent">técnica</span>
+          </h2>
+          <div class="timeline">
+            <div class="timeline__item reveal">
+              <div class="timeline__dot"></div>
+              <div class="timeline__card">
+                <div class="timeline__year">2024 — 2025 · Egresado</div>
+                <h3 class="timeline__title">Bootcamp Desarrollo Backend</h3>
+                <p class="timeline__org">
+                  Desarrollado junto a la <strong>Universidad de Chile</strong>
+                </p>
+                <p class="timeline__desc">
+                  Formación intensiva y práctica en desarrollo backend con
+                  estándares de la industria. Construcción de proyectos reales
+                  con arquitectura limpia, APIs REST, autenticación, bases de
+                  datos relacionales, despliegue en la nube y documentación
+                  profesional.
+                </p>
+                <div class="timeline__curriculum">
+                  <span class="tc__item">Node.js</span>
+                  <span class="tc__item">NestJS</span>
+                  <span class="tc__item">TypeScript</span>
+                  <span class="tc__item">PostgreSQL</span>
+                  <span class="tc__item">TypeORM</span>
+                  <span class="tc__item">JWT</span>
+                  <span class="tc__item">Swagger</span>
+                  <span class="tc__item">Docker</span>
+                  <span class="tc__item">AWS</span>
+                  <span class="tc__item">Testing</span>
+                  <span class="tc__item">Git &amp; GitHub</span>
+                  <span class="tc__item">React</span>
+                  <span class="tc__item">React Native</span>
+                </div>
+              </div>
+            </div>
+            <div class="timeline__item reveal">
+              <div class="timeline__dot"></div>
+              <div class="timeline__card">
+                <div class="timeline__year">2022 — 2025 · Egresado</div>
+                <h3 class="timeline__title">
+                  Técnico en Programación y Análisis de Sistemas
+                </h3>
+                <p class="timeline__org">
+                  <strong>Instituto Profesional San Sebastián</strong>
+                </p>
+                <p class="timeline__desc">
+                  Carrera técnica completa: fundamentos de programación,
+                  análisis y diseño de sistemas, bases de datos, desarrollo web,
+                  metodologías de software y lógica de negocio.
+                </p>
+                <div class="timeline__curriculum">
+                  <span class="tc__item">Programación</span>
+                  <span class="tc__item">Análisis de Sistemas</span>
+                  <span class="tc__item">Bases de datos</span>
+                  <span class="tc__item">Desarrollo Web</span>
+                  <span class="tc__item">Lógica de negocio</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════════════════ QUÉ CONSTRUYO ══════════════════════ -->
+      <section class="section build" id="build">
+        <div class="container">
+          <div class="section__label">03 — Especialidad</div>
+          <h2 class="section__title">
+            Qué <span class="accent">construyo</span>
+          </h2>
+          <div class="build__grid">
+            <div class="build__card reveal">
+              <div class="build__icon">⚡</div>
+              <h3>Desarrollo web</h3>
+              <p>
+                Landing pages, páginas web corporativas, páginas para servicios,
+                catálogos digitales y e-commerce con una experiencia clara y
+                responsive.
+              </p>
+            </div>
+            <div class="build__card reveal">
+              <div class="build__icon">🗄️</div>
+              <h3>Aplicaciones web y móviles</h3>
+              <p>
+                Aplicaciones web, soluciones móviles en React Native y paneles
+                administrativos conectados a servicios backend.
+              </p>
+            </div>
+            <div class="build__card reveal">
+              <div class="build__icon">🔐</div>
+              <h3>Backend y APIs REST</h3>
+              <p>
+                Backend para aplicaciones, autenticación, bases de datos, lógica
+                de negocio e APIs documentadas e integrables.
+              </p>
+            </div>
+            <div class="build__card reveal">
+              <div class="build__icon">🤖</div>
+              <h3>Sistemas para negocios</h3>
+              <p>
+                Sistemas de reservas, sistemas de gestión, gestión de clientes,
+                catálogos, e-commerce y digitalización de procesos para pequeñas
+                y medianas empresas.
+              </p>
+            </div>
+            <div class="build__card reveal">
+              <div class="build__icon">🔗</div>
+              <h3>Integraciones y automatización</h3>
+              <p>
+                Integración con APIs externas, flujos automatizados,
+                notificaciones y conexión entre servicios digitales.
+              </p>
+            </div>
+            <div class="build__card reveal">
+              <div class="build__icon">🏗️</div>
+              <h3>Inteligencia artificial aplicada</h3>
+              <p>
+                Funciones inteligentes para apoyar análisis, organización de
+                información y automatización, con revisión humana.
+              </p>
+            </div>
+          </div>
+          <div class="industries-panel reveal">
+            <h3>Sectores en los que puedo ayudarte</h3>
+            <div class="industries-list">
+              <span class="industry-chip">Emprendimientos</span>
+              <span class="industry-chip">Restaurantes</span>
+              <span class="industry-chip">Tiendas</span>
+              <span class="industry-chip">Servicios profesionales</span>
+              <span class="industry-chip">Hospitales</span>
+              <span class="industry-chip">Centros médicos</span>
+              <span class="industry-chip">Clínicas dentales</span>
+              <span class="industry-chip">Peluquerías</span>
+              <span class="industry-chip">Centros de estética</span>
+              <span class="industry-chip">Pequeñas y medianas empresas</span>
+            </div>
+            <p class="industries-note">
+              <span aria-hidden="true">i</span> En salud, desarrollo soluciones
+              de gestión, reservas, información y apoyo administrativo; no
+              sistemas médicos críticos.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════════════════ PROYECTOS ══════════════════════ -->
+      <section class="section projects" id="projects">
+        <div class="container">
+          <div class="section__label">04 — Proyectos</div>
+          <h2 class="section__title">
+            Proyectos <span class="accent">destacados</span>
+          </h2>
+          <div class="projects__grid">
+            <!-- SoccerInteli — Featured -->
+            <div class="project-card project-card--featured reveal">
+              <div class="project-card__header">
+                <div class="project-card__status">
+                  <span class="dot dot--green"></span> Producción
+                </div>
+                <div class="project-card__tags">
+                  <span>NestJS</span><span>React Native</span><span>IA</span
+                  ><span>APIs deportivas</span>
+                </div>
+              </div>
+              <h3 class="project-card__title">SoccerInteli / PrediSoccer</h3>
+              <p class="project-card__desc">
+                Aplicacion movil de análisis deportivo con consumo de datos de
+                fútbol, integración de inteligencia artificial, análisis de
+                partidos, sugerencias de combinadas, backend NestJS y frontend
+                con React Native.
+              </p>
+              <div class="project-card__details">
+                <div class="detail">
+                  <span class="detail__label">Problema</span
+                  ><span class="detail__val"
+                    >Centraliza datos y facilita el análisis previo de
+                    partidos.</span
+                  >
+                </div>
+                <div class="detail">
+                  <span class="detail__label">Tecnologías</span
+                  ><span class="detail__val"
+                    >NestJS, React Native, APIs deportivas e IA.</span
+                  >
+                </div>
+                <div class="detail">
+                  <span class="detail__label">Funciones</span
+                  ><span class="detail__val"
+                    >Análisis, métricas y sugerencias de combinadas.</span
+                  >
+                </div>
+              </div>
+              <div class="project-showcase project-showcase--mobile">
+                <img
+                  class="project-showcase__main"
+                  src="assets/img/predisoccer1.jpeg"
+                  alt="Pantalla principal de PrediSoccer"
+                  loading="lazy"
+                />
+                <button
+                  class="project-showcase__toggle"
+                  type="button"
+                  aria-expanded="false"
+                >
+                  Ver más fotos
+                </button>
+                <div class="project-photo-carousel" aria-hidden="true">
+                  <div class="project-photo-carousel__viewport">
+                    <div class="project-photo-carousel__track">
+                      <figure class="project-photo-carousel__slide">
+                        <img
+                          src="assets/img/predisoccer2.jpeg"
+                          alt="Análisis de partido con inteligencia artificial"
+                          loading="lazy"
+                        />
+                      </figure>
+                      <figure class="project-photo-carousel__slide">
+                        <img
+                          src="assets/img/predisoccer3.jpeg"
+                          alt="Predicciones y estadísticas deportivas"
+                          loading="lazy"
+                        />
+                      </figure>
+                      <figure class="project-photo-carousel__slide">
+                        <img
+                          src="assets/img/predisoccer4.jpeg"
+                          alt="Vista móvil de PrediSoccer"
+                          loading="lazy"
+                        />
+                      </figure>
+                      <figure class="project-photo-carousel__slide">
+                        <img
+                          src="assets/img/predisoccer5.jpeg"
+                          alt="Detalle de información deportiva en PrediSoccer"
+                          loading="lazy"
+                        />
+                      </figure>
+                    </div>
+                  </div>
+                  <div class="project-photo-carousel__nav">
+                    <button
+                      class="project-photo-carousel__prev"
+                      type="button"
+                      aria-label="Foto anterior"
+                    >
+                      &#8592;
+                    </button>
+                    <div
+                      class="project-photo-carousel__indicators"
+                      aria-label="Seleccionar foto"
+                    ></div>
+                    <button
+                      class="project-photo-carousel__next"
+                      type="button"
+                      aria-label="Foto siguiente"
+                    >
+                      &#8594;
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Locotoons -->
+            <div class="project-card reveal">
+              <div class="project-card__header">
+                <div class="project-card__status">
+                  <span class="dot dot--green"></span> Completo
+                </div>
+                <div class="project-card__tags">
+                  <span>Node.js</span><span>PostgreSQL</span><span>JWT</span>
+                </div>
+              </div>
+              <h3 class="project-card__title">Locotoons</h3>
+              <p class="project-card__desc">
+                E-commerce completo de figuras anime. Catálogo con categorías,
+                carrito de compras, sistema de login y registro, gestión de
+                sesiones y lógica comercial real.
+              </p>
+              <div class="project-card__details">
+                <div class="detail">
+                  <span class="detail__label">Problema</span
+                  ><span class="detail__val"
+                    >Digitaliza la venta y administración de figuras
+                    anime.</span
+                  >
+                </div>
+                <div class="detail">
+                  <span class="detail__label">Tecnologías</span
+                  ><span class="detail__val">Node.js, PostgreSQL y JWT.</span>
+                </div>
+                <div class="detail">
+                  <span class="detail__label">Funciones</span
+                  ><span class="detail__val"
+                    >Productos, categorías, usuarios, carrito y órdenes.</span
+                  >
+                </div>
+              </div>
+              <div class="project-showcase project-showcase--pair">
+                <img
+                  class="project-showcase__main"
+                  src="assets/img/locotoons.png"
+                  alt="Locotoons pantalla 1"
+                  loading="lazy"
+                />
+                <button
+                  class="project-showcase__toggle"
+                  type="button"
+                  aria-expanded="false"
+                >
+                  Ver más fotos
+                </button>
+                <div class="project-photo-carousel" aria-hidden="true">
+                  <div class="project-photo-carousel__viewport">
+                    <div class="project-photo-carousel__track">
+                      <figure class="project-photo-carousel__slide">
+                        <img
+                          src="assets/img/locotoons2.png"
+                          alt="Locotoons pantalla 2"
+                          loading="lazy"
+                        />
+                      </figure>
+                      <figure class="project-photo-carousel__slide">
+                        <img
+                          src="assets/img/locotoons3.png"
+                          alt="Locotoons pantalla 3"
+                          loading="lazy"
+                        />
+                      </figure>
+                      <figure class="project-photo-carousel__slide">
+                        <img
+                          src="assets/img/locotoons4.png"
+                          alt="Locotoons pantalla 4"
+                          loading="lazy"
+                        />
+                      </figure>
+                      <figure class="project-photo-carousel__slide">
+                        <img
+                          src="assets/img/locotoons5.png"
+                          alt="Locotoons pantalla 5"
+                          loading="lazy"
+                        />
+                      </figure>
+                      <figure class="project-photo-carousel__slide">
+                        <img
+                          src="assets/img/locotoons6.png"
+                          alt="Locotoons pantalla 6"
+                          loading="lazy"
+                        />
+                      </figure>
+                      <figure class="project-photo-carousel__slide">
+                        <img
+                          src="assets/img/locotoons7.png"
+                          alt="Locotoons pantalla 7"
+                          loading="lazy"
+                        />
+                      </figure>
+                      <figure class="project-photo-carousel__slide">
+                        <img
+                          src="assets/img/locotoons8.png"
+                          alt="Locotoons pantalla 8"
+                          loading="lazy"
+                        />
+                      </figure>
+                    </div>
+                  </div>
+                  <div class="project-photo-carousel__nav">
+                    <button
+                      class="project-photo-carousel__prev"
+                      type="button"
+                      aria-label="Foto anterior"
+                    >
+                      &#8592;
+                    </button>
+                    <div
+                      class="project-photo-carousel__indicators"
+                      aria-label="Seleccionar foto"
+                    ></div>
+                    <button
+                      class="project-photo-carousel__next"
+                      type="button"
+                      aria-label="Foto siguiente"
+                    >
+                      &#8594;
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- MediAlert -->
+            <div class="project-card reveal">
+              <div class="project-card__header">
+                <div class="project-card__status">
+                  <span class="dot dot--green"></span> Completo
+                </div>
+                <div class="project-card__tags">
+                  <span>NestJS</span><span>TypeScript</span
+                  ><span>Reservas</span>
+                </div>
+              </div>
+              <h3 class="project-card__title">MediAlert</h3>
+              <p class="project-card__desc">
+                MediAlert es una aplicacion web fullstack de gestión médica que
+                permite registrar pacientes, iniciar sesión según rol, consultar
+                especialidades y médicos, revisar agendas, reservar y cancelar
+                horas, gestionar reservas personales, acceder a telemedicina,
+                subir y descargar archivos clínicos, administrar medicamentos
+                mediante un pastillero y apoyar la operación de recepción y
+                administración médica.
+              </p>
+              <p class="project-card__desc">
+                El backend fue desarrollado con NestJS, TypeScript, TypeORM y
+                MySQL, aplicando contenidos aprendidos en el Bootcamp Backend de
+                la Universidad de Chile, como APIs REST, arquitectura modular,
+                DTOs, validaciones, autenticación JWT, autorización por roles,
+                Swagger, transacciones, control de errores, auditoría y
+                prevención de reservas duplicadas.
+              </p>
+              <p class="project-card__desc">
+                El frontend utiliza React, Vite y TypeScript, con rutas
+                protegidas, Context API y servicios para consumir el backend. La
+                aplicación está desplegada en la nube utilizando Vercel para el
+                frontend, Render para la API y Railway para MySQL, por lo que
+                puede demostrarse desde un computador o teléfono con conexión a
+                internet.
+              </p>
+              <div class="project-card__details">
+                <div class="detail">
+                  <span class="detail__label">Problema</span
+                  ><span class="detail__val"
+                    >Ordena reservas, recordatorios e información de
+                    usuarios.</span
+                  >
+                </div>
+                <div class="detail">
+                  <span class="detail__label">Tecnologías</span
+                  ><span class="detail__val"
+                    >NestJS, TypeScript y React Native.</span
+                  >
+                </div>
+                <div class="detail">
+                  <span class="detail__label">Funciones</span
+                  ><span class="detail__val"
+                    >Reservas, alertas y gestión de información.</span
+                  >
+                </div>
+              </div>
+              <div class="project-showcase project-showcase--pair">
+                <img
+                  class="project-showcase__main"
+                  src="assets/img/medialert1.png?v=20260716-2"
+                  alt="MediAlert pantalla 1"
+                  loading="lazy"
+                />
+                <button
+                  class="project-showcase__toggle"
+                  type="button"
+                  aria-expanded="false"
+                >
+                  Ver más fotos
+                </button>
+                <div class="project-photo-carousel" aria-hidden="true">
+                  <div class="project-photo-carousel__viewport">
+                    <div class="project-photo-carousel__track">
+                      <figure class="project-photo-carousel__slide">
+                        <img
+                          src="assets/img/medialert2.png?v=20260716-2"
+                          alt="MediAlert pantalla 2"
+                          loading="lazy"
+                        />
+                      </figure>
+                      <figure class="project-photo-carousel__slide">
+                        <img
+                          src="assets/img/medialert3.png?v=20260716-2"
+                          alt="MediAlert pantalla 3"
+                          loading="lazy"
+                        />
+                      </figure>
+                      <figure class="project-photo-carousel__slide">
+                        <img
+                          src="assets/img/medialert4.png?v=20260716-2"
+                          alt="MediAlert pantalla 4"
+                          loading="lazy"
+                        />
+                      </figure>
+                    </div>
+                  </div>
+                  <div class="project-photo-carousel__nav">
+                    <button
+                      class="project-photo-carousel__prev"
+                      type="button"
+                      aria-label="Foto anterior"
+                    >
+                      &#8592;
+                    </button>
+                    <div
+                      class="project-photo-carousel__indicators"
+                      aria-label="Seleccionar foto"
+                    ></div>
+                    <button
+                      class="project-photo-carousel__next"
+                      type="button"
+                      aria-label="Foto siguiente"
+                    >
+                      &#8594;
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════════════════ STACK ══════════════════════ -->
+      <section class="section stack" id="stack">
+        <div class="container">
+          <div class="section__label">05 — Stack técnico</div>
+          <h2 class="section__title">
+            Tecnologías que <span class="accent">domino</span>
+          </h2>
+          <div class="stack__categories">
+            <article class="stack__category stack__category--primary reveal">
+              <span class="stack__level">Stack principal</span>
+              <h3 class="stack__cat-title">
+                <span class="stack__cat-icon">⚙️</span> Backend y lenguajes
+              </h3>
+              <div class="stack__tags">
+                <span>Node.js</span><span>NestJS</span><span>TypeScript</span
+                ><span>JavaScript</span><span>APIs REST</span>
+              </div>
+            </article>
+
+            <article class="stack__category reveal">
+              <span class="stack__level">Experiencia práctica</span>
+              <h3 class="stack__cat-title">
+                <span class="stack__cat-icon">⌨️</span> Lenguajes
+                complementarios
+              </h3>
+              <div class="stack__tags"><span>Java</span><span>PHP</span></div>
+            </article>
+
+            <article class="stack__category reveal">
+              <span class="stack__level">Experiencia práctica</span>
+              <h3 class="stack__cat-title">
+                <span class="stack__cat-icon">📱</span> Frontend y móvil
+              </h3>
+              <div class="stack__tags">
+                <span>React</span><span>React Native</span><span>HTML</span
+                ><span>CSS</span><span>WordPress</span>
+              </div>
+            </article>
+
+            <article class="stack__category reveal">
+              <span class="stack__level">Experiencia práctica</span>
+              <h3 class="stack__cat-title">
+                <span class="stack__cat-icon">🗄️</span> Bases de datos
+              </h3>
+              <div class="stack__tags">
+                <span>MySQL</span><span>SQLite</span><span>MongoDB</span>
+              </div>
+            </article>
+
+            <article class="stack__category stack__category--wide reveal">
+              <span class="stack__level">Buenas prácticas con NestJS</span>
+              <h3 class="stack__cat-title">
+                <span class="stack__cat-icon">🔐</span> Seguridad, validación y
+                arquitectura
+              </h3>
+              <div class="stack__tags">
+                <span>JWT</span><span>Variables de entorno</span
+                ><span>DTOs</span><span>Validación de datos</span>
+                <span>Guards</span><span>Pipes</span><span>Interceptors</span
+                ><span>Manejo centralizado de errores</span>
+                <span>Controladores</span><span>Servicios</span
+                ><span>Repositorios</span><span>Arquitectura modular</span>
+                <span>Lógica de negocio</span
+                ><span>Integración de APIs externas</span>
+              </div>
+            </article>
+
+            <article class="stack__category reveal">
+              <span class="stack__level">Herramientas y metodologías</span>
+              <h3 class="stack__cat-title">
+                <span class="stack__cat-icon">🛠️</span> Documentación, pruebas y
+                despliegue
+              </h3>
+              <div class="stack__tags">
+                <span>Swagger / OpenAPI: documentación y exploración</span
+                ><span>Postman</span><span>Testing</span> <span>Git</span
+                ><span>GitHub</span><span>Docker</span><span>AWS</span
+                ><span>Despliegue y configuración</span>
+              </div>
+            </article>
+
+            <article class="stack__category reveal">
+              <span class="stack__level">IA aplicada al desarrollo</span>
+              <h3 class="stack__cat-title">
+                <span class="stack__cat-icon">🤖</span> Planificación,
+                desarrollo y automatización
+              </h3>
+              <div class="stack__tags">
+                <span>Desarrollo asistido por IA</span
+                ><span>Gestión de contexto</span
+                ><span>Documentación para agentes</span>
+                <span>Agent Skills</span><span>Subagentes especializados</span
+                ><span>Prompts estructurados</span> <span>Claude Code</span
+                ><span>Codex</span><span>ChatGPT</span
+                ><span>Revisión humana</span>
+                <span>Automatización de tareas repetitivas</span
+                ><span>Uso responsable de IA</span>
+              </div>
+              <p class="stack__note">
+                Uso la IA como apoyo para planificar, desarrollar, documentar,
+                revisar y automatizar, manteniendo siempre revisión humana sobre
+                el resultado.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════════════════ PROCESO ══════════════════════ -->
+      <section class="section process" id="process">
+        <div class="container">
+          <div class="section__label">06 — Cómo trabajo</div>
+          <h2 class="section__title">
+            Proceso de <span class="accent">trabajo</span>
+          </h2>
+          <div class="process__steps">
+            <div class="process__step reveal">
+              <div class="process__step-num">01</div>
+              <div class="process__step-content">
+                <h3>Entiendo tu negocio</h3>
+                <p>
+                  Primera reunión para mapear el problema, los flujos de datos y
+                  el objetivo real del sistema. Sin supuestos.
+                </p>
+              </div>
+            </div>
+            <div class="process__connector" aria-hidden="true"></div>
+            <div class="process__step reveal">
+              <div class="process__step-num">02</div>
+              <div class="process__step-content">
+                <h3>Diseño la arquitectura</h3>
+                <p>
+                  Defino estructura de datos, endpoints, integraciones
+                  necesarias y criterios de éxito antes de escribir una línea.
+                </p>
+              </div>
+            </div>
+            <div class="process__connector" aria-hidden="true"></div>
+            <div class="process__step reveal">
+              <div class="process__step-num">03</div>
+              <div class="process__step-content">
+                <h3>Desarrollo iterativo</h3>
+                <p>
+                  Entrego avances funcionales, no promesas. Puedes probar el
+                  sistema mientras lo construimos.
+                </p>
+              </div>
+            </div>
+            <div class="process__connector" aria-hidden="true"></div>
+            <div class="process__step reveal">
+              <div class="process__step-num">04</div>
+              <div class="process__step-content">
+                <h3>Entrega y soporte</h3>
+                <p>
+                  Documentación, pruebas, despliegue y acompañamiento
+                  post-entrega. El proyecto no termina en el merge.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════════════════ SERVICIOS ══════════════════════ -->
+      <section class="section services" id="services">
+        <div class="container">
+          <div class="section__label">07 — Servicios</div>
+          <h2 class="section__title">
+            Qué puedo hacer <span class="accent">por ti</span>
+          </h2>
+          <div class="services__grid">
+            <article class="service-card reveal">
+              <div class="service-card__icon">🌐</div>
+              <h3>Desarrollo web</h3>
+              <p>
+                Presencia digital profesional, clara y adaptable a cada
+                pantalla.
+              </p>
+              <p class="service-card__examples">
+                Landing pages · Sitios corporativos · Páginas para servicios ·
+                Catálogos · E-commerce
+              </p>
+              <a
+                href="https://wa.me/56987354067?text=Hola%20Randy%2C%20vi%20tu%20portafolio%20y%20me%20gustar%C3%ADa%20conversar%20sobre%20un%20proyecto%20digital."
+                class="service-card__cta"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Consultar por WhatsApp</a
+              >
+            </article>
+
+            <article class="service-card reveal">
+              <div class="service-card__icon">⚙️</div>
+              <h3>Backend y APIs</h3>
+              <p>
+                La base técnica para aplicaciones seguras, organizadas e
+                integrables.
+              </p>
+              <p class="service-card__examples">
+                APIs REST · Backend · Autenticación · Bases de datos ·
+                Integraciones externas
+              </p>
+              <a
+                href="https://wa.me/56987354067?text=Hola%20Randy%2C%20vi%20tu%20portafolio%20y%20me%20gustar%C3%ADa%20conversar%20sobre%20un%20proyecto%20digital."
+                class="service-card__cta"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Consultar por WhatsApp</a
+              >
+            </article>
+
+            <article class="service-card reveal">
+              <div class="service-card__icon">📱</div>
+              <h3>Aplicaciones móviles</h3>
+              <p>
+                Experiencias móviles conectadas a APIs y orientadas a procesos
+                concretos.
+              </p>
+              <p class="service-card__examples">
+                React Native · Formularios · Reservas · Recordatorios · Consumo
+                de APIs
+              </p>
+              <a
+                href="https://wa.me/56987354067?text=Hola%20Randy%2C%20vi%20tu%20portafolio%20y%20me%20gustar%C3%ADa%20conversar%20sobre%20un%20proyecto%20digital."
+                class="service-card__cta"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Consultar por WhatsApp</a
+              >
+            </article>
+
+            <article class="service-card reveal">
+              <div class="service-card__icon">🏢</div>
+              <h3>Sistemas para negocios</h3>
+              <p>
+                Herramientas para ordenar información y digitalizar tareas del
+                día a día.
+              </p>
+              <p class="service-card__examples">
+                Reservas · Clientes · Paneles administrativos · Procesos ·
+                Pequeños negocios
+              </p>
+              <a
+                href="https://wa.me/56987354067?text=Hola%20Randy%2C%20vi%20tu%20portafolio%20y%20me%20gustar%C3%ADa%20conversar%20sobre%20un%20proyecto%20digital."
+                class="service-card__cta"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Consultar por WhatsApp</a
+              >
+            </article>
+
+            <article class="service-card reveal">
+              <div class="service-card__icon">🤖</div>
+              <h3>Automatización e inteligencia artificial</h3>
+              <p>
+                IA e integraciones aplicadas como apoyo a tareas y flujos de
+                información.
+              </p>
+              <p class="service-card__examples">
+                Automatizaciones · Funciones inteligentes · Flujos de
+                información · Asistentes
+              </p>
+              <a
+                href="https://wa.me/56987354067?text=Hola%20Randy%2C%20vi%20tu%20portafolio%20y%20me%20gustar%C3%ADa%20conversar%20sobre%20un%20proyecto%20digital."
+                class="service-card__cta"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Consultar por WhatsApp</a
+              >
+            </article>
+
+            <article class="service-card reveal">
+              <div class="service-card__icon">🔧</div>
+              <h3>Integraciones y mantenimiento</h3>
+              <p>
+                Continuidad técnica para conectar, corregir y evolucionar
+                sistemas existentes.
+              </p>
+              <p class="service-card__examples">
+                Integración de APIs · Corrección de errores · Actualizaciones ·
+                Mantenimiento
+              </p>
+              <a
+                href="https://wa.me/56987354067?text=Hola%20Randy%2C%20vi%20tu%20portafolio%20y%20me%20gustar%C3%ADa%20conversar%20sobre%20un%20proyecto%20digital."
+                class="service-card__cta"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Consultar por WhatsApp</a
+              >
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════════════════ CONTACTO ══════════════════════ -->
+      <section class="section contact" id="contact">
+        <div class="container">
+          <div class="section__label">08 — Contacto</div>
+          <div class="contact__inner">
+            <div class="contact__text">
+              <h2 class="section__title">
+                Hablemos de tu <span class="accent">proyecto</span>
+              </h2>
+              <p>
+                Si tienes una idea, un sistema que mejorar o un proyecto que
+                necesita backend sólido, escríbeme. Respondo rápido y sin
+                rodeos.
+              </p>
+              <div class="contact__info">
+                <div class="contact__item">
+                  <span class="contact__item-icon">📧</span>
+                  <div>
+                    <span class="contact__item-label">Correo</span>
+                    <a
+                      href="mailto:randy.vilches@outlook.es"
+                      class="contact__item-val"
+                      >randy.vilches@outlook.es</a
+                    >
+                  </div>
+                </div>
+                <div class="contact__item">
+                  <span class="contact__item-icon">📱</span>
+                  <div>
+                    <span class="contact__item-label">WhatsApp</span>
+                    <a
+                      href="https://wa.me/56987354067?text=Hola%20Randy%2C%20vi%20tu%20portafolio%20y%20me%20gustar%C3%ADa%20conversar%20sobre%20un%20proyecto%20digital."
+                      class="contact__item-val"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >+56 9 8735 4067</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card de disponibilidad -->
+            <div class="contact__avail-card reveal">
+              <div class="contact__avail-row">
+                <span class="contact__avail-icon">🟢</span>
+                <div>
+                  <span class="contact__avail-label">Disponibilidad</span>
+                  <span class="contact__avail-val"
+                    >Disponible para nuevos proyectos</span
+                  >
+                </div>
+              </div>
+              <div class="contact__avail-row">
+                <span class="contact__avail-icon">⚡</span>
+                <div>
+                  <span class="contact__avail-label">Tiempo de respuesta</span>
+                  <span class="contact__avail-val">Menos de 24 horas</span>
+                </div>
+              </div>
+              <div class="contact__avail-row">
+                <span class="contact__avail-icon">🌍</span>
+                <div>
+                  <span class="contact__avail-label">Modalidad</span>
+                  <span class="contact__avail-val"
+                    >Remoto · Freelance · Por proyecto</span
+                  >
+                </div>
+              </div>
+              <div class="contact__avail-row">
+                <span class="contact__avail-icon">🎯</span>
+                <div>
+                  <span class="contact__avail-label">Especialidad</span>
+                  <span class="contact__avail-val"
+                    >Backend · APIs · IA · Integraciones</span
+                  >
+                </div>
+              </div>
+              <div class="contact__avail-divider"></div>
+              <p class="contact__avail-note">
+                Primera consulta gratuita. Cuéntame tu idea y te entrego una
+                propuesta concreta.
+              </p>
+            </div>
+          </div>
+
+          <div class="contact__actions">
+            <a
+              href="https://wa.me/56987354067?text=Hola%20Randy%2C%20vi%20tu%20portafolio%20y%20me%20gustar%C3%ADa%20conversar%20sobre%20un%20proyecto%20digital."
+              class="btn btn--whatsapp"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                width="20"
+                height="20"
+                fill="currentColor"
+              >
+                <path
+                  d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"
+                />
+              </svg>
+              Escribir por WhatsApp
+            </a>
+            <a href="mailto:randy.vilches@outlook.es" class="btn btn--outline">
+              Enviar correo
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ══════════════════════ FOOTER ══════════════════════ -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__top">
+          <div class="footer__brand">
+            <a href="#hero" class="logo">
+              <span class="logo__bracket">{</span>
+              <span class="logo__name"
+                >Randy<span class="logo__accent">.</span>dev</span
+              >
+              <span class="logo__bracket">}</span>
+            </a>
+            <p class="footer__tagline">
+              Desarrollador Backend — APIs, datos, lógica e integraciones para
+              proyectos reales.
+            </p>
+          </div>
+          <div class="footer__links">
+            <div class="footer__col">
+              <h4>Contacto</h4>
+              <a href="mailto:randy.vilches@outlook.es"
+                >randy.vilches@outlook.es</a
+              >
+              <a
+                href="https://wa.me/56987354067?text=Hola%20Randy%2C%20vi%20tu%20portafolio%20y%20me%20gustar%C3%ADa%20conversar%20sobre%20un%20proyecto%20digital."
+                target="_blank"
+                rel="noopener noreferrer"
+                >WhatsApp · +56 9 8735 4067</a
+              >
+            </div>
+            <div class="footer__col">
+              <h4>Redes</h4>
+              <a
+                href="https://github.com/randyman123"
+                target="_blank"
+                rel="noopener noreferrer"
+                >GitHub · randyman123</a
+              >
+              <a
+                href="https://www.linkedin.com/in/randy-israel-vilches-mella-9a5986162/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >LinkedIn</a
+              >
+            </div>
+            <div class="footer__col">
+              <h4>Secciones</h4>
+              <a href="#about">Sobre mí</a>
+              <a href="#projects">Proyectos</a>
+              <a href="#services">Servicios</a>
+            </div>
+          </div>
+        </div>
+        <div class="footer__bottom">
+          <p>© 2026 <strong>Randy Vilches</strong> — Desarrollador Backend</p>
+          <p class="footer__bottom-right">randy.vilches@outlook.es</p>
+        </div>
+      </div>
+    </footer>
+
+    <div
+      class="project-image-viewer"
+      id="project-image-viewer"
+      aria-hidden="true"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Imagen ampliada del proyecto"
+    >
+      <button
+        class="project-image-viewer__close"
+        type="button"
+        aria-label="Cerrar imagen ampliada"
+      >
+        &times;
+      </button>
+      <button
+        class="project-image-viewer__control project-image-viewer__control--prev"
+        type="button"
+        aria-label="Ver imagen anterior"
+      >
+        &#10094;
+      </button>
+      <img class="project-image-viewer__image" src="" alt="" />
+      <button
+        class="project-image-viewer__control project-image-viewer__control--next"
+        type="button"
+        aria-label="Ver imagen siguiente"
+      >
+        &#10095;
+      </button>
+      <p class="project-image-viewer__counter" aria-live="polite"></p>
+    </div>
+
+    <script src="script.js?v=20260716-6"></script>
+  </body>
+</html>
